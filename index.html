@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TaskGlade 隐私政策</title>
+<style>
+  :root { --ink:#1a1a1a; --muted:#6b6b73; --line:#e5e5ea; --accent:#5148bd; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#fff; color:var(--ink);
+    font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:56px 24px 96px; }
+  h1 { font-size:32px; line-height:1.25; margin:0 0 8px; letter-spacing:-.02em; }
+  .meta { color:var(--muted); font-size:14px; margin-bottom:36px; }
+  h2 { font-size:19px; margin:36px 0 10px; }
+  p, li { color:#2c2c30; }
+  ul { padding-left:22px; }
+  a { color:var(--accent); }
+  .box { background:#f7f7fb; border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin:24px 0; }
+  footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px; }
+  code { background:#f2f2f6; padding:1px 5px; border-radius:4px; font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>TaskGlade 隐私政策</h1>
+  <div class="meta">生效日期：2026-11-29 · 开发者：iMastermind Information Technology Co., LTD</div>
+
+  <p>TaskGlade（以下简称“本应用”）是一款本地优先的任务管理应用。我们尽量不收集你的数据，也不要求你创建账户。</p>
+
+  <div class="box">
+    简要说明：任务数据默认只保存在你的设备上。只有当你主动使用 AI 功能时，相关文本才会发送给你在设置中选择的模型服务商。
+  </div>
+
+  <h2>1. 数据存储</h2>
+  <p>任务、项目、情境、标签、收件箱、回顾和参考资料默认保存在你的设备本地（SQLite 数据库）。当前版本没有账户系统，也不会自动上传到开发者服务器。</p>
+
+  <h2>2. AI 功能</h2>
+  <p>只有当你主动使用 AI 功能时，相关文本才会发送给你在设置中选择的模型服务商：</p>
+  <ul>
+    <li><strong>收件箱解析 / 理清：</strong>收件箱原文</li>
+    <li><strong>智能组织：</strong>所选任务标题，以及项目、情境、标签名称</li>
+    <li><strong>智能回顾：</strong>本地统计、部分已完成任务标题、缺少下一步行动的项目名称</li>
+    <li><strong>执行建议：</strong>候选任务标题、截止时间、优先级、精力，以及你选择的情境</li>
+  </ul>
+  <p>如果你选择 DeepSeek、OpenAI 或 Claude，请求会直接发送到对应服务商，并受其隐私政策约束；开发者不经过、不保存这些请求。选择 Ollama 时，请求发送到你配置的本地地址。</p>
+  <p>API Key 保存在系统钥匙串中，不写入数据库或日志。</p>
+
+  <h2>3. 收集与共享</h2>
+  <p>本应用不包含广告、分析或跟踪 SDK，不向开发者出售或共享你的个人数据。备份文件仅在你主动导出时生成，保存在你选择的位置。</p>
+
+  <h2>4. 权限</h2>
+  <p>当前版本仅使用网络权限，以访问你配置的 AI 服务。未来如加入语音、相册或通知功能，会在使用前请求系统权限，并更新本政策。</p>
+
+  <h2>5. 数据删除</h2>
+  <p>你可以在应用内删除条目，或卸载应用以清除本地数据。已经发送给第三方 AI 服务商的数据，需按该服务商的删除机制处理。</p>
+
+  <h2>6. 儿童</h2>
+  <p>本应用不面向 13 岁以下儿童，也不会主动收集儿童的个人信息。</p>
+
+  <h2>7. 政策变更</h2>
+  <p>政策更新会在本页面发布，并更新生效日期。重大变更会在应用内或本页面显著提示。</p>
+
+  <h2>8. 联系我们</h2>
+  <p>如有隐私相关问题，请通过 GitHub Issues 联系：<br>
+  <a href="https://github.com/multind/taskglade-privacy/issues">https://github.com/multind/taskglade-privacy/issues</a></p>
+  <p>开发者：iMastermind Information Technology Co., LTD</p>
+
+  <footer>
+    本页面是 TaskGlade iOS 应用的隐私政策，可直接用于 App Store Connect 的“隐私政策网址”和支持网址。
+  </footer>
+</main>
+</body>
+</html>
