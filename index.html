@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TaskGlade 隐私政策</title>
+<title>TaskGlade Privacy Policy</title>
 <style>
   :root { --ink:#1a1a1a; --muted:#6b6b73; --line:#e5e5ea; --accent:#5148bd; }
   * { box-sizing: border-box; }
@@ -23,52 +23,50 @@
 </head>
 <body>
 <main>
-  <h1>TaskGlade 隐私政策</h1>
-  <div class="meta">生效日期：2026-11-29 · 开发者：iMastermind Information Technology Co., LTD</div>
+  <h1>TaskGlade Privacy Policy</h1>
+  <div class="meta">Effective November 29, 2026 · Last updated December 1, 2026<br>
+    Developer: iMastermind Information Technology Co., LTD</div>
 
-  <p>TaskGlade（以下简称“本应用”）是一款本地优先的任务管理应用。我们尽量不收集你的数据，也不要求你创建账户。</p>
+  <p>TaskGlade is a local-first task manager for Android, iOS, and macOS. You can use it without creating a TaskGlade account.</p>
 
   <div class="box">
-    简要说明：任务数据默认只保存在你的设备上。只有当你主动使用 AI 功能时，相关文本才会发送给你在设置中选择的模型服务商。
+    Your task data stays on your device by default. Optional AI, WebDAV backup, and iCloud sync features send the data described below to services you choose to use.
   </div>
 
-  <h2>1. 数据存储</h2>
-  <p>任务、项目、情境、标签、收件箱、回顾和参考资料默认保存在你的设备本地（SQLite 数据库）。当前版本没有账户系统，也不会自动上传到开发者服务器。</p>
+  <h2>1. Local data and exports</h2>
+  <p>TaskGlade stores your tasks, projects, contexts, tags, inbox entries, reviews, and reference materials in a local SQLite database. When you export a backup, the app writes a copy to the location you choose. Your operating system's backup settings may also apply to app data.</p>
 
-  <h2>2. AI 功能</h2>
-  <p>只有当你主动使用 AI 功能时，相关文本才会发送给你在设置中选择的模型服务商：</p>
+  <h2>2. Optional AI features</h2>
+  <p>When you invoke an AI feature, TaskGlade sends the information needed for that feature to the model endpoint you configured:</p>
   <ul>
-    <li><strong>收件箱解析 / 理清：</strong>收件箱原文</li>
-    <li><strong>智能组织：</strong>所选任务标题，以及项目、情境、标签名称</li>
-    <li><strong>智能回顾：</strong>本地统计、部分已完成任务标题、缺少下一步行动的项目名称</li>
-    <li><strong>执行建议：</strong>候选任务标题、截止时间、优先级、精力，以及你选择的情境</li>
+    <li><strong>Inbox parsing and clarification</strong> uses the original inbox text.</li>
+    <li><strong>Smart organization</strong> uses selected task titles and available project, context, and tag names.</li>
+    <li><strong>AI review</strong> uses local statistics, a sample of completed task titles, and the names of projects that lack a next action.</li>
+    <li><strong>Next-action suggestions</strong> use candidate task titles, due dates, priorities, energy levels, and your selected context.</li>
   </ul>
-  <p>如果你选择 DeepSeek、OpenAI 或 Claude，请求会直接发送到对应服务商，并受其隐私政策约束；开发者不经过、不保存这些请求。选择 Ollama 时，请求发送到你配置的本地地址。</p>
-  <p>API Key 保存在系统钥匙串中，不写入数据库或日志。</p>
+  <p>Cloud AI requests go directly over HTTPS to DeepSeek, OpenAI, or Anthropic, depending on your selection. The selected provider's privacy policy governs its processing and retention. Ollama requests go to the endpoint you specify. TaskGlade keeps AI API keys in the platform's secure credential storage.</p>
 
-  <h2>3. 收集与共享</h2>
-  <p>本应用不包含广告、分析或跟踪 SDK，不向开发者出售或共享你的个人数据。备份文件仅在你主动导出时生成，保存在你选择的位置。</p>
+  <h2>3. Optional backups and sync</h2>
+  <ul>
+    <li><strong>WebDAV backup</strong> transfers your backup over HTTPS directly to or from the WebDAV server you configure. TaskGlade stores the connection credentials in the platform's secure credential storage. The server operator manages copies stored on that server.</li>
+    <li><strong>iCloud sync on iOS and macOS</strong> uses Apple's private CloudKit database for your Apple Account to keep your app data in sync. Apple's privacy policy applies to the iCloud service.</li>
+  </ul>
 
-  <h2>4. 权限</h2>
-  <p>当前版本仅使用网络权限，以访问你配置的 AI 服务。未来如加入语音、相册或通知功能，会在使用前请求系统权限，并更新本政策。</p>
+  <h2>4. Permissions and data sharing</h2>
+  <p>Internet access supports optional AI and WebDAV features, and iCloud sync on supported Apple devices. On iOS and macOS, voice capture requests microphone and speech recognition permissions when you use it and requires on-device speech recognition. Image text capture uses Apple's Vision framework to read text from an image you select.</p>
+  <p>TaskGlade contains no advertising, analytics, or tracking SDKs. The developer has no server that receives your task data or relays your AI, WebDAV, or iCloud requests, and does not sell your personal data.</p>
 
-  <h2>5. 数据删除</h2>
-  <p>你可以在应用内删除条目，或卸载应用以清除本地数据。已经发送给第三方 AI 服务商的数据，需按该服务商的删除机制处理。</p>
+  <h2>5. Data retention and deletion</h2>
+  <p>Local app data is retained on your device until you delete items in the app or remove its local data. Manage exported files and WebDAV backups separately at the location where you saved them. Use Apple's iCloud storage controls for any iCloud copy and the relevant AI provider's deletion process for data you sent to that provider.</p>
 
-  <h2>6. 儿童</h2>
-  <p>本应用不面向 13 岁以下儿童，也不会主动收集儿童的个人信息。</p>
+  <h2>6. Children</h2>
+  <p>TaskGlade is intended for users aged 13 or older. We do not knowingly collect personal information from children under 13.</p>
 
-  <h2>7. 政策变更</h2>
-  <p>政策更新会在本页面发布，并更新生效日期。重大变更会在应用内或本页面显著提示。</p>
+  <h2>7. Policy changes</h2>
+  <p>We publish updates and their dates on this page. We identify material changes here or in the app.</p>
 
-  <h2>8. 联系我们</h2>
-  <p>如有隐私相关问题，请通过 GitHub Issues 联系：<br>
-  <a href="https://github.com/multind/taskglade-privacy/issues">https://github.com/multind/taskglade-privacy/issues</a></p>
-  <p>开发者：iMastermind Information Technology Co., LTD</p>
-
-  <footer>
-    本页面是 TaskGlade iOS 应用的隐私政策，可直接用于 App Store Connect 的“隐私政策网址”和支持网址。
-  </footer>
+  <h2>8. Contact</h2>
+  <p>For privacy questions, contact iMastermind Information Technology Co., LTD through the <a href="https://github.com/multind/taskglade-privacy/issues">TaskGlade privacy and support page on GitHub</a>.</p>
 </main>
 </body>
 </html>
